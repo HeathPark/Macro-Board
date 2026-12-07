@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T01:35:31.417096+09:00",
+  "updated_at": "2026-12-08T06:17:04.967964+09:00",
   "items": [
     {
       "id": "MMF",
@@ -117,21 +117,21 @@
       "id": "BRKB",
       "status": "success",
       "source": "yfinance",
-      "rows": 2,
+      "rows": 1,
       "reason": null
     },
     {
       "id": "MSFT",
       "status": "success",
       "source": "yfinance",
-      "rows": 2,
+      "rows": 1,
       "reason": null
     },
     {
       "id": "VOO",
       "status": "success",
       "source": "yfinance",
-      "rows": 2,
+      "rows": 1,
       "reason": null
     },
     {
@@ -152,21 +152,21 @@
       "id": "SP500",
       "status": "success",
       "source": "yfinance",
-      "rows": 2,
+      "rows": 1,
       "reason": null
     },
     {
       "id": "NASDAQ",
       "status": "success",
       "source": "yfinance",
-      "rows": 2,
+      "rows": 1,
       "reason": null
     },
     {
       "id": "SOX",
       "status": "success",
       "source": "yfinance",
-      "rows": 2,
+      "rows": 1,
       "reason": null
     },
     {
@@ -208,7 +208,7 @@
       "id": "US10Y",
       "status": "success",
       "source": "yfinance",
-      "rows": 2,
+      "rows": 1,
       "reason": null
     },
     {
