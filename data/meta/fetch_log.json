@@ -1,116 +1,116 @@
 {
-  "updated_at": "2026-12-10T07:59:29.856179+09:00",
+  "updated_at": "2026-12-11T09:58:16.811103+09:00",
   "items": [
     {
       "id": "MMF",
       "status": "success",
       "source": "pykrx",
-      "rows": 1,
+      "rows": 2,
       "reason": null
     },
     {
       "id": "CD",
       "status": "success",
       "source": "FinanceDataReader",
-      "rows": 1,
+      "rows": 2,
       "reason": null
     },
     {
       "id": "KTB3",
       "status": "success",
       "source": "FinanceDataReader",
-      "rows": 1,
+      "rows": 2,
       "reason": null
     },
     {
       "id": "KTB30",
       "status": "success",
       "source": "FinanceDataReader",
-      "rows": 1,
+      "rows": 2,
       "reason": null
     },
     {
       "id": "USDST",
       "status": "success",
       "source": "FinanceDataReader",
-      "rows": 1,
+      "rows": 2,
       "reason": null
     },
     {
       "id": "USTB3M",
       "status": "success",
       "source": "pykrx",
-      "rows": 1,
+      "rows": 2,
       "reason": null
     },
     {
       "id": "SOFR",
       "status": "success",
       "source": "FinanceDataReader",
-      "rows": 1,
+      "rows": 2,
       "reason": null
     },
     {
       "id": "UST30",
       "status": "success",
       "source": "FinanceDataReader",
-      "rows": 1,
+      "rows": 2,
       "reason": null
     },
     {
       "id": "GOLD_INT",
       "status": "success",
       "source": "pykrx",
-      "rows": 1,
+      "rows": 2,
       "reason": null
     },
     {
       "id": "GOLD_KRX",
       "status": "success",
       "source": "pykrx",
-      "rows": 1,
+      "rows": 2,
       "reason": null
     },
     {
       "id": "SPX",
       "status": "success",
       "source": "FinanceDataReader",
-      "rows": 1,
+      "rows": 2,
       "reason": null
     },
     {
       "id": "K200",
       "status": "success",
       "source": "FinanceDataReader",
-      "rows": 1,
+      "rows": 2,
       "reason": null
     },
     {
       "id": "KDIV",
       "status": "success",
       "source": "FinanceDataReader",
-      "rows": 1,
+      "rows": 2,
       "reason": null
     },
     {
       "id": "WTI",
       "status": "success",
       "source": "FinanceDataReader",
-      "rows": 1,
+      "rows": 2,
       "reason": null
     },
     {
       "id": "SEC",
       "status": "success",
       "source": "FinanceDataReader",
-      "rows": 1,
+      "rows": 2,
       "reason": null
     },
     {
       "id": "HYNIX",
       "status": "success",
       "source": "FinanceDataReader",
-      "rows": 1,
+      "rows": 2,
       "reason": null
     },
     {
@@ -173,7 +173,7 @@
       "id": "USDKRW",
       "status": "success",
       "source": "yfinance",
-      "rows": 1,
+      "rows": 2,
       "reason": null
     },
     {
