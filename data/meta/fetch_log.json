@@ -1,117 +1,117 @@
 {
-  "updated_at": "2026-12-17T03:35:42.459992+09:00",
+  "updated_at": "2026-12-17T23:48:47.950479+09:00",
   "items": [
     {
       "id": "MMF",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "pykrx",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "CD",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "FinanceDataReader",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "KTB3",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "FinanceDataReader",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "KTB30",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "FinanceDataReader",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "USDST",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "FinanceDataReader",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "USTB3M",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "pykrx",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "SOFR",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "FinanceDataReader",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "UST30",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "FinanceDataReader",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "GOLD_INT",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "pykrx",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "GOLD_KRX",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "pykrx",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "SPX",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "FinanceDataReader",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "K200",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "FinanceDataReader",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "KDIV",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "FinanceDataReader",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "WTI",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "FinanceDataReader",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "SEC",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "FinanceDataReader",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "HYNIX",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "FinanceDataReader",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "BRKB",
@@ -136,17 +136,17 @@
     },
     {
       "id": "KOSPI",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "yfinance",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "KOSDAQ",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "collection_failed"
+      "status": "success",
+      "source": "yfinance",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "SP500",
@@ -171,10 +171,10 @@
     },
     {
       "id": "USDKRW",
-      "status": "failed",
-      "source": null,
-      "rows": 0,
-      "reason": "yahoo_unavailable"
+      "status": "success",
+      "source": "yfinance",
+      "rows": 1,
+      "reason": null
     },
     {
       "id": "DXY",
