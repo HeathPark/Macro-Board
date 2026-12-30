@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T01:08:50.982166+09:00",
+  "updated_at": "2026-12-31T00:45:59.284821+09:00",
   "items": [
     {
       "id": "MMF",
@@ -11,28 +11,28 @@
     {
       "id": "CD",
       "status": "success",
-      "source": "FinanceDataReader",
+      "source": "pykrx",
       "rows": 1,
       "reason": null
     },
     {
       "id": "KTB3",
       "status": "success",
-      "source": "FinanceDataReader",
+      "source": "pykrx",
       "rows": 1,
       "reason": null
     },
     {
       "id": "KTB30",
       "status": "success",
-      "source": "FinanceDataReader",
+      "source": "pykrx",
       "rows": 1,
       "reason": null
     },
     {
       "id": "USDST",
       "status": "success",
-      "source": "FinanceDataReader",
+      "source": "pykrx",
       "rows": 1,
       "reason": null
     },
@@ -46,14 +46,14 @@
     {
       "id": "SOFR",
       "status": "success",
-      "source": "FinanceDataReader",
+      "source": "pykrx",
       "rows": 1,
       "reason": null
     },
     {
       "id": "UST30",
       "status": "success",
-      "source": "FinanceDataReader",
+      "source": "pykrx",
       "rows": 1,
       "reason": null
     },
@@ -74,42 +74,42 @@
     {
       "id": "SPX",
       "status": "success",
-      "source": "FinanceDataReader",
+      "source": "pykrx",
       "rows": 1,
       "reason": null
     },
     {
       "id": "K200",
       "status": "success",
-      "source": "FinanceDataReader",
+      "source": "pykrx",
       "rows": 1,
       "reason": null
     },
     {
       "id": "KDIV",
       "status": "success",
-      "source": "FinanceDataReader",
+      "source": "pykrx",
       "rows": 1,
       "reason": null
     },
     {
       "id": "WTI",
       "status": "success",
-      "source": "FinanceDataReader",
+      "source": "pykrx",
       "rows": 1,
       "reason": null
     },
     {
       "id": "SEC",
       "status": "success",
-      "source": "FinanceDataReader",
+      "source": "pykrx",
       "rows": 1,
       "reason": null
     },
     {
       "id": "HYNIX",
       "status": "success",
-      "source": "FinanceDataReader",
+      "source": "pykrx",
       "rows": 1,
       "reason": null
     },
